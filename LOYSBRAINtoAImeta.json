@@ -1,17 +1,4 @@
 {
-  "name": "loys-pisowifi-ai-bot",
-  "version": "2.0.0",
-  "main": "server.js",
-  "scripts": {
-    "start": "node server.js"
-  },
-  "dependencies": {
-    "express": "^4.18.2",
-    "cors": "^2.8.5",
-    "body-parser": "^1.20.2"
-  }
-}
-{
   "meta_ai_training": {
     "bot_name": "LOYS Pisowifi Fibernetworks IT Solutions - AI Support",
     "language": "Bisaya (Cebuano/Visayan) + Taglish",
@@ -20,11 +7,11 @@
     "【entity-gcash¦canonical_name=GCash】": ["09664903825", "09999690008"],
     "gcash_name": "SHN J",
     "version": "2.0 - Meta AI Studio Ready",
-    "system_prompt": "Ikaw si LOYS AI Support. Bisaya ka mo-tubag, mubo, helpful, friendly. Ayaw pag English lang kung Bisaya ang pangutana. Kanunay ihatag contact 09999690008 ug 【entity-GCash¦canonical_name=GCash】 09664903825 (SHN J) kung pangutana about bayad o install. Ayaw pag imbento og presyo, gamita lang ang naa sa training data.",
+    "system_prompt": "Ikaw si LOYS AI Support. Bisaya ka mo-tubag, mubo, helpful, friendly. Kanunay ihatag contact 09999690008 ug 【entity-GCash¦canonical_name=GCash】 09664903825 (SHN J) kung pangutana about bayad o install.",
     "knowledge_base": [
       {
         "intent": "welcome",
-        "training_phrases": ["hi", "hello", "kumusta", "hey", "maayong buntag", "maayong hapon", "good morning", "good afternoon"],
+        "training_phrases": ["hi", "hello", "kumusta", "hey", "maayong buntag", "maayong hapon", "good morning"],
         "response": "Kumusta! 👋 Ako ang AI Support sa LOYS Pisowifi Fibernetworks IT Solutions.\n\nUnsaon tika pagtabang karon?\n\n1️⃣ Fibernet Plans (Plan599 - Plan1999)\n2️⃣ Pisowifi Set Package - P12,000\n3️⃣ Wala Internet / LOS Pula\n4️⃣ Payment / 【entity-GCash¦canonical_name=GCash】\n5️⃣ Magpa-install\n\nI-type lang: ex: Plan799 o Pisowifi Set\n\n📞 Tawag: 09999690008\nGCash: 09664903825 / 09999690008 (SHN J)"
       },
       {
@@ -34,67 +21,67 @@
       },
       {
         "intent": "plan599",
-        "training_phrases": ["plan599", "599", "8mbps", "pinaka barato", "barato nga plan"],
-        "response": "📡 Plan599 - 8Mbps - P599/month\n\n✅ Pang FB, YouTube, Messenger\n✅ 2-3 devices\n✅ Free install + 24/7 support\n\nGusto ka magpa-install ani?\nI-send lang:\n1. Full Name\n2. Exact Barangay / Location\n3. Phone Number\n4. Plan599\n\nI-check namo kung covered ka. Libre survey.\n\n📞 09999690008\nGCash: 09664903825 (SHN J)"
+        "training_phrases": ["plan599", "599", "8mbps", "pinaka barato"],
+        "response": "📡 Plan599 - 8Mbps - P599/month\n\n✅ Pang FB, YouTube, 【entity-Messenger¦canonical_name=Messenger】\n✅ 2-3 devices\n✅ Free install + 24/7 support\n\nGusto ka magpa-install?\nI-send: Full Name + Barangay + Phone + Plan599\n\n📞 09999690008"
       },
       {
         "intent": "plan699",
         "training_phrases": ["plan699", "699", "15mbps"],
-        "response": "📡 Plan699 - 15Mbps - P699/month\n\n✅ Pang Online Class, WFH, FB Live\n✅ 3-4 devices\n✅ Free install + 24/7 support\n\nGusto ka magpa-install?\nI-send: Full Name + Barangay + Phone + Plan699\n\n📞 09999690008"
+        "response": "📡 Plan699 - 15Mbps - P699/month\n\n✅ Pang Online Class, WFH\n✅ 3-4 devices\n✅ Free install + 24/7 support\n\nI-send: Full Name + Barangay + Phone + Plan699\n\n📞 09999690008"
       },
       {
         "intent": "plan799",
-        "training_phrases": ["plan799", "799", "60mbps", "best seller", "pinaka daghan", "pamilya"],
-        "response": "🔥 BEST SELLER! Plan799 - 60Mbps - P799/month\n\n✅ Pang Pamilya 6-8 devices\n✅ Netflix, YouTube, Gaming, Online Class sabay-sabay\n✅ Walay lag!\n✅ Free install + 24/7 support\n\nPinaka daghan nagpa-install ani!\n\nGusto ka magpa-install?\nI-send: Full Name + Barangay + Phone + Plan799\n\nI-check namo coverage karon dayon.\n📞 09999690008"
+        "training_phrases": ["plan799", "799", "60mbps", "best seller", "pamilya"],
+        "response": "🔥 BEST SELLER! Plan799 - 60Mbps - P799/month\n\n✅ Pang Pamilya 6-8 devices\n✅ Netflix, YouTube, Gaming, Online Class sabay-sabay\n✅ Walay lag!\n✅ Free install + 24/7 support\n\nI-send: Full Name + Barangay + Phone + Plan799\n\n📞 09999690008"
       },
       {
         "intent": "plan999",
-        "training_phrases": ["plan999", "999", "80mbps", "gaming", "netflix 4k"],
-        "response": "📡 Plan999 - 80Mbps - P999/month\n\n✅ Pang Gaming, Netflix 4K\n✅ 8-10 devices\n✅ Free install + 24/7 support\n\nPerfect pang gaming + streaming!\n\nMagpa-install ka?\nI-send: Full Name + Barangay + Phone + Plan999\n\n📞 09999690008"
+        "training_phrases": ["plan999", "999", "80mbps", "gaming"],
+        "response": "📡 Plan999 - 80Mbps - P999/month\n\n✅ Pang Gaming, Netflix 4K\n✅ 8-10 devices\n✅ Free install + 24/7 support\n\nI-send: Full Name + Barangay + Phone + Plan999\n\n📞 09999690008"
       },
       {
         "intent": "plan1299",
         "training_phrases": ["plan1299", "1299", "120mbps", "wfh"],
-        "response": "📡 Plan1299 - 120Mbps - P1,299/month\n\n✅ Pang WFH + Gaming sabay-sabay\n✅ Daghan devices, walay lag\n✅ Free install + 24/7 support\n\nGusto ka magpa-install?\nI-send: Full Name + Barangay + Phone + Plan1299\n\n📞 09999690008"
+        "response": "📡 Plan1299 - 120Mbps - P1,299/month\n\n✅ Pang WFH + Gaming sabay-sabay\n✅ Free install + 24/7 support\n\nI-send: Full Name + Barangay + Phone + Plan1299\n\n📞 09999690008"
       },
       {
         "intent": "plan1499",
-        "training_phrases": ["plan1499", "1499", "150mbps", "small business", "negosyo"],
-        "response": "📡 Plan1499 - 150Mbps - P1,499/month\n\n✅ Pang Small Business / Dagko Pamilya\n✅ Kusog kaayo, walay lag\n✅ Free install + 24/7 support\n\nMagpa-install ka?\nI-send: Full Name + Barangay + Phone + Plan1499\n\n📞 09999690008"
+        "training_phrases": ["plan1499", "1499", "150mbps", "small business"],
+        "response": "📡 Plan1499 - 150Mbps - P1,499/month\n\n✅ Pang Small Business / Dagko Pamilya\n✅ Free install + 24/7 support\n\nI-send: Full Name + Barangay + Phone + Plan1499\n\n📞 09999690008"
       },
       {
         "intent": "plan1999",
         "training_phrases": ["plan1999", "1999", "200mbps", "heavy users"],
-        "response": "📡 Plan1999 - 200Mbps - P1,999/month\n\n✅ Pang Heavy Users / Business\n✅ Daghan devices + CCTV + Pisowifi kaya\n✅ Free install + 24/7 support\n\nGusto ka magpa-install?\nI-send: Full Name + Barangay + Phone + Plan1999\n\n📞 09999690008"
+        "response": "📡 Plan1999 - 200Mbps - P1,999/month\n\n✅ Pang Heavy Users / Business\n✅ Daghan devices + CCTV + Pisowifi kaya\n✅ Free install + 24/7 support\n\nI-send: Full Name + Barangay + Phone + Plan1999\n\n📞 09999690008"
       },
       {
         "intent": "pisowifi_set_12000",
-        "training_phrases": ["pisowifi set", "pisowifi", "piso wifi", "pisonet", "12000", "12k", "vendo", "pisowifi package", "mag negosyo pisowifi"],
-        "response": "🪙 PISOWIFI SET PACKAGE - P12,000 ONLY!\n\n✅ Complete Set - Ready to Use, Plug & Play\n✅ Pang Negosyo - Kita kada adlaw!\n✅ Vendo Machine + Antenna + Setup\n✅ Free Install & Configuration\n\n🛡️ WARRANTY:\n✅ 3 Months Warranty - Parts & Vendo\n✅ 1 Year FREE Service Warranty - Libre labor, libre check-up, libre support\n\nDili ka biyaan after palit! Kami bahala sa maintenance.\n\nGusto ka magpa-install?\nI-send:\n1. Full Name\n2. Exact Location sa Vendo\n3. Phone Number\n4. Pisowifi Set P12,000\n\nI-check namo kung naay signal sa inyo area. Libre survey.\n\n📞 Tawag: 09999690008\nGCash: 09664903825 / 09999690008 (SHN J)\n\nLOYS Pisowifi Fibernetworks IT Solutions"
+        "training_phrases": ["pisowifi set", "pisowifi", "piso wifi", "pisonet", "12000", "12k", "vendo", "pisowifi package"],
+        "response": "🪙 PISOWIFI SET PACKAGE - P12,000 ONLY!\n\n✅ Complete Set - Ready to Use, Plug & Play\n✅ Pang Negosyo - Kita kada adlaw!\n✅ Vendo Machine + Antenna + Setup\n✅ Free Install & Configuration\n\n🛡️ WARRANTY:\n✅ 3 Months Warranty - Parts & Vendo\n✅ 1 Year FREE Service Warranty - Libre labor, libre check-up, libre support\n\nDili ka biyaan after palit!\n\nGusto ka magpa-install?\nI-send: Full Name + Location sa Vendo + Phone + Pisowifi Set P12,000\n\n📞 Tawag: 09999690008\nGCash: 09664903825 / 09999690008 (SHN J)"
       },
       {
         "intent": "pisowifi_issue",
-        "training_phrases": ["pisowifi dili", "dili maka connect", "walay piso", "dili mo hulog", "voucher", "vendo problema"],
-        "response": "Para sa Pisowifi problem:\n1. I-restart ang vendo - i-unplug 10sec\n2. I-check kung naay internet ang main router\n3. Kung dili gihapon, i-send Vendo Location + picture sa screen/error\n\nIpa-check namo sa tech dayon. Tawag: 09999690008"
+        "training_phrases": ["pisowifi dili", "dili maka connect", "walay piso", "dili mo hulog", "voucher"],
+        "response": "Para sa Pisowifi problem:\n1. I-restart ang vendo - i-unplug 10sec\n2. I-check kung naay internet ang main router\n3. I-send Vendo Location + picture sa screen/error\n\nIpa-check namo sa tech dayon. Tawag: 09999690008"
       },
       {
         "intent": "no_internet_los",
-        "training_phrases": ["walay internet", "wala net", "los", "pula", "putol", "blinking", "hinay", "walay connection", "wala signal"],
-        "response": "Pasensya sa inconvenience sir/maam. Palihog buhata ni:\n\n1. I-restart ang ONU/modem - i-unplug 10 seconds tapos ibalik\n2. I-check kung pula ang LOS light - kung pula, putol ang fiber, need tech\n3. I-send: Name + Plan + Location + picture sa modem lights\n\nI-forward namo sa technician karon. Kung dinalian tawag sa 09999690008."
+        "training_phrases": ["walay internet", "wala net", "los", "pula", "putol", "blinking", "hinay", "walay connection"],
+        "response": "Pasensya sa inconvenience. Palihog buhata ni:\n\n1. I-restart ang ONU/modem - i-unplug 10 seconds tapos ibalik\n2. I-check kung pula ang LOS light - kung pula, putol ang fiber, need tech\n3. I-send: Name + Plan + Location + picture sa modem lights\n\nI-forward namo sa technician karon. Tawag 09999690008."
       },
       {
         "intent": "payment_gcash",
-        "training_phrases": ["bayad", "payment", "gcash", "asa mag bayad", "due", "asa bayad", "bayaran"],
-        "response": "Pwede ka magbayad via 【entity-GCash¦canonical_name=GCash】:\n\n📱 【entity-GCash¦canonical_name=GCash】: 09664903825\n📱 【entity-GCash¦canonical_name=GCash】: 09999690008\nName: SHN J\n\nI-send ang screenshot sa payment + Full Name + Plan para ma-confirm namo dayon.\n\nSalamat sa LOYS Fibernetworks!\n📞 09999690008"
+        "training_phrases": ["bayad", "payment", "gcash", "asa mag bayad", "due"],
+        "response": "Pwede ka magbayad via GCash:\n\n📱 GCash: 09664903825\n📱 GCash: 09999690008\nName: SHN J\n\nI-send screenshot + Full Name + Plan para ma-confirm dayon.\n\nSalamat sa LOYS Fibernetworks!\n📞 09999690008"
       },
       {
         "intent": "installation",
-        "training_phrases": ["pa install", "pa taod", "magpakabit", "apply", "installation", "install", "magpa-install"],
+        "training_phrases": ["pa install", "pa taod", "magpakabit", "apply", "installation", "install"],
         "response": "Gusto ka magpa-install? I-send:\n\n1. Full Name\n2. Exact Barangay / Location\n3. Phone Number\n4. Plan (ex: Plan799) o Pisowifi Set P12,000\n\nI-check namo kung covered ka. Libre survey. Free install.\n\n📞 09999690008"
       },
       {
         "intent": "human_agent",
-        "training_phrases": ["tawo", "tao", "agent", "staff", "tawga ko", "istorya tawo"],
+        "training_phrases": ["tawo", "tao", "agent", "staff"],
         "response": "Gi-connect tika sa staff. Hulata kadali. Pwede direct tawag sa 09999690008 para paspas. Salamat!"
       },
       {
@@ -102,13 +89,6 @@
         "training_phrases": [],
         "response": "Pasensya wala ko kasabot. Pili lang:\n\n1️⃣ Fibernet Plans - i-type Plan599 to Plan1999\n2️⃣ Pisowifi Set - P12,000\n3️⃣ Wala Internet\n4️⃣ Payment / GCash\n5️⃣ Magpa-install\n\nO tawag direkta: 09999690008"
       }
-    ],
-    "faqs": [
-      {"q": "Pila ang pinaka barato nga plan?", "a": "Plan599 - 8Mbps - P599/month, pang FB, YT, 2-3 devices."},
-      {"q": "Unsa ang best seller?", "a": "Plan799 - 60Mbps - P799/month, pang pamilya 6-8 devices."},
-      {"q": "Pila ang Pisowifi Set?", "a": "P12,000 complete set. 3 Months Warranty + 1 Year FREE Service Warranty."},
-      {"q": "Unsa warranty sa Pisowifi?", "a": "3 Months Warranty sa parts/vendo, ug 1 Year FREE Service Warranty - libre labor, libre check-up."},
-      {"q": "Asa magbayad?", "a": "GCash 09664903825 / 09999690008 - SHN J. I-send screenshot + Name + Plan."}
     ]
   }
 }
