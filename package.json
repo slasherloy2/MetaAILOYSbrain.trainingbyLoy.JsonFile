@@ -1,6 +1,7 @@
 {
-  "name": "loys-pisowifi-ai-bot",
+  "name": "loys-bisaya-bot",
   "version": "2.0.0",
+  "description": "LOYS Pisowifi Fibernetworks IT Solutions - AI Support - Meta AI Brain",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
