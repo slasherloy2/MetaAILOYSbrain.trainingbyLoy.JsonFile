@@ -1,14 +1,17 @@
 {
-  "name": "loys-bisaya-bot",
-  "version": "2.0.0",
-  "description": "LOYS Pisowifi Fibernetworks IT Solutions - AI Support - Meta AI Brain",
+  "name": "loys-ai-bot",
+  "version": "2.1.0",
+  "description": "LOYS Pisowifi Fibernetworks IT Solutions - AI Support Bot for Messenger",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
   },
+  "engines": {
+    "node": "20.x"
+  },
   "dependencies": {
-    "express": "^4.18.2",
-    "cors": "^2.8.5",
-    "body-parser": "^1.20.2"
+    "express": "^4.19.2",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5"
   }
 }
